@@ -12,7 +12,7 @@
 </head>
 <body>
     <div class="container">
-        <h1>Welcome to the Festive Mega Sale! 🛍️</h1>
+        <h1>Welcome to the Festive Mega Sale!  10% Off🛍️</h1>
         <p>Our High-Availability Swarm Cluster is keeping this page up during peak traffic.</p>
         <p class="status">System Status: Active & Operational</p>
     </div>
